@@ -1,0 +1,10 @@
+4.1 - Cadastre o gato "Bichento" > TestPet
+4.2 - Cadastre a usuária "Hermione Granger" > TestUser
+4.3 - Venda o "Bichento" para a "Hermione Granger" > TestStore
+4.4 - Consulte o status do animal após a venda > TestPet - Porque o status não muda?
+4.5 - Consulte a ordem de venda do animal > TestStore
+4.6 - Comente se há algo estranho ou incompleto nesta transação de venda
+
+//Problemas:
+O modelo não possui um campo para vincular o userId ou o nome do cliente diretamente no pedido (Order) do pet. A entidade Order (Pedido) vincula apenas o petId à quantidade e ao status.
+Ao fazer o POST da Order, a Petstore não altera automaticamente o status do pet para "sold" (vendido). Tem que fazer um PUT para o pet para atualizar o status.

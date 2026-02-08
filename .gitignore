@@ -1,0 +1,7 @@
+# Compilados do Maven
+target/
+# Eclipse
+.settings/
+.project
+.classpath
+.factorypath
